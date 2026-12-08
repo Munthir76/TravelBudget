@@ -106,7 +106,7 @@ Trips are stored in the browser's `localStorage` under each user's ID. They are 
 |---|---|---|
 | Munthir Saleem Alfarsi | API, budget logic, testing and deployment | Currency converter and ExchangeRate-API integration, expense management and totals, unit tests, GitHub Pages workflow |
 | Ali Battiyyah | Authentication, routing and trip data | Firebase Authentication, protected routing, per-user storage, trip management |
-| Nawaf | React UI, responsive styling and user experience | Responsive and keyboard-accessible layout, home and demo pages, tables, cards and alerts, screenshots |
+| Nawaf Osama Baryan | React UI, responsive styling and user experience | Responsive and keyboard-accessible layout, home and demo pages, tables, cards and alerts, screenshots |
 
 ## References
 - [React](https://react.dev/)
