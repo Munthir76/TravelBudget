@@ -2,7 +2,7 @@
 
 TravelBudget is a React web application for students, independent travelers and families who want to plan a trip budget, record spending and estimate costs in other currencies. It was built for the CPIT405 course.
 
-<!-- After deployment, add here:  **Live demo:** https://USERNAME.github.io/TravelBudget/ -->
+**Live demo:** https://munthir76.github.io/TravelBudget/
 
 ## Features
 - Email/password sign-up, sign-in and sign-out with Firebase Authentication.
