@@ -14,3 +14,6 @@ Run `npm test`. The unit tests cover budget totals, overspending, category total
 8. Refresh the page: the trips are still there.
 9. Convert SAR 1,000 to USD in the currency converter.
 10. Sign out, then sign in again.
+11. Choose the **Other** category: a text box appears and must be filled.
+12. Open a trip, press **Share trip** and enter a friend's email. Sign in with the friend's account: the trip appears under **Shared trips**.
+13. As the friend, press **Dispute** on an expense and give a reason. Sign in as the owner to see it and press **Resolve**.
