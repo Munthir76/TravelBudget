@@ -11,7 +11,7 @@ export default function TripDetail({ trip, onUpdate, onEdit, onDelete }) {
 
   // Expenses matching the filter and search, newest first
   const list = trip.expenses
-    .filter(e => (filter === 'All' || e.category === filter) && e.description.toLowerCase().includes(search.toLowerCase()))
+    .filter(e => (filter === 'All' || e.category === filter) && `${e.description} ${e.detail || ''}`.toLowerCase().includes(search.toLowerCase()))
     .sort((a, b) => b.date.localeCompare(a.date));
 
   function save(expense) {
@@ -154,7 +154,7 @@ export default function TripDetail({ trip, onUpdate, onEdit, onDelete }) {
                 {list.map(e => (
                   <tr key={e.id}>
                     <td>{e.description}</td>
-                    <td>{e.category}</td>
+                    <td>{e.category}{e.detail ? ` — ${e.detail}` : ''}</td>
                     <td>{e.date}</td>
                     <td>{money(e.amount, trip.currency)}</td>
                     <td>
