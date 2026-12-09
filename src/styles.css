@@ -813,3 +813,47 @@ td:first-child {
 .form-grid > .full {
   grid-column: 1 / -1;
 }
+
+/* Shared trips */
+.shared-title {
+  margin-top: 22px;
+}
+
+.member-list {
+  margin: 8px 0 14px;
+  padding-inline-start: 20px;
+}
+
+.share-form {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.share-form > div {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.expense-meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.dispute {
+  margin-top: 4px;
+  padding: 4px 8px;
+  background: #fff4e5;
+  border: 1px solid #eccf9d;
+  border-radius: 6px;
+  color: #7a4b00;
+  font-size: 0.78rem;
+  white-space: normal;
+}
+
