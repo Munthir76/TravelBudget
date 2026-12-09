@@ -8,11 +8,11 @@ TravelBudget is a React web application for students, independent travelers and 
 - Email/password sign-up, sign-in and sign-out with Firebase Authentication.
 - Protected `/dashboard` route that only signed-in users can open.
 - Create, edit and delete trips with destination, dates, budget and currency.
-- Add, edit, delete, search and filter expenses.
+- Add, edit, delete, search and filter expenses. Choosing the **Other** category opens a text box to describe the expense.
 - Automatic totals, category breakdown and overspending warning.
 - Currency converter using ExchangeRate-API, with caching, timeout and error messages.
 - Responsive layout with keyboard support: `Enter` submits forms, `Esc` closes the trip form, cancels expense editing or clears the search.
-- Shared trips: invite friends by email so several accounts see the same trip, add expenses and dispute an expense with a reason.
+- Shared trips: the owner invites friends by email, so several accounts see the same trip in real time. Every member can add expenses and dispute an expense with a reason; the dispute is shown on the expense until someone presses Resolve. Only the owner can add members or delete the trip.
 - Public `/demo` page with temporary sample data.
 
 ## Screenshots
@@ -25,6 +25,9 @@ TravelBudget is a React web application for students, independent travelers and 
 
 ### Dashboard
 ![Dashboard with a trip, its totals and category breakdown](docs/screenshots/dashboard.png)
+
+### Shared trips
+![A shared trip with its members, an expense dispute and an Other expense](docs/screenshots/shared-trips.png)
 
 ### Currency converter
 ![Currency converter showing SAR to USD](docs/screenshots/converter.png)
