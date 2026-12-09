@@ -808,3 +808,8 @@ td:first-child {
     scroll-behavior: auto!important;
   }
 }
+
+/* A form field that spans the whole row */
+.form-grid > .full {
+  grid-column: 1 / -1;
+}
