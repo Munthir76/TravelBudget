@@ -12,6 +12,7 @@ TravelBudget is a React web application for students, independent travelers and 
 - Automatic totals, category breakdown and overspending warning.
 - Currency converter using ExchangeRate-API, with caching, timeout and error messages.
 - Responsive layout with keyboard support: `Enter` submits forms, `Esc` closes the trip form, cancels expense editing or clears the search.
+- Shared trips: invite friends by email so several accounts see the same trip, add expenses and dispute an expense with a reason.
 - Public `/demo` page with temporary sample data.
 
 ## Screenshots
@@ -67,6 +68,9 @@ VITE_FIREBASE_APP_ID=your_app_id
 
 `.env` is ignored by Git. Never commit service-account keys or passwords.
 
+### Shared trips (Firestore)
+Shared trips are stored in Cloud Firestore. In the Firebase console open Build > Firestore Database > Create database, then open the Rules tab, paste the contents of [`firestore.rules`](firestore.rules) and press Publish. Private trips keep working without this step.
+
 ## Deployment (GitHub Pages)
 The workflow in `.github/workflows/deploy.yml` runs the tests, builds the app and publishes it on every push to `main`.
 
@@ -91,7 +95,7 @@ The workflow in `.github/workflows/deploy.yml` runs the tests, builds the app an
 | `src/pages` | Home, sign-in, dashboard and converter pages |
 | `src/components` | Layout, route guard, trip card, trip form, trip details and expense form |
 | `src/context` | Authentication context |
-| `src/lib` | Budget calculations, Firebase setup and exchange-rate requests |
+| `src/lib` | Budget calculations, Firebase setup, shared-trip database access and exchange-rate requests |
 | `tests` | Unit tests |
 | `docs` | Screenshots and testing guide |
 
@@ -99,7 +103,7 @@ The workflow in `.github/workflows/deploy.yml` runs the tests, builds the app an
 `GET https://open.er-api.com/v6/latest/{base}` returns daily rates for the base currency. Successful results are cached until the next update. Rates are indicative, not bank quotes. Attribution: [Rates By Exchange Rate API](https://www.exchangerate-api.com/).
 
 ## Data and limitations
-Trips are stored in the browser's `localStorage` under each user's ID. They are not synced between devices or encrypted, so do not enter sensitive data. Each trip uses one currency; convert foreign amounts before recording them.
+Private trips are stored in the browser's `localStorage` under each user's ID. They are not synced between devices or encrypted, so do not enter sensitive data. Shared trips are stored in Firestore and are visible only to the emails listed on the trip. Each trip uses one currency; convert foreign amounts before recording them.
 
 ## Team
 | Member | Main role | Work |
