@@ -4,6 +4,10 @@ TravelBudget is a React web application for students, independent travelers and 
 
 **Live demo:** https://munthir76.github.io/TravelBudget/
 
+## Documents
+- [Project Report (PDF)](docs/TravelBudget-Report.pdf)
+- [Project Proposal (PDF)](docs/TravelBudget-Proposal.pdf)
+
 ## Features
 - Email/password sign-up, sign-in and sign-out with Firebase Authentication.
 - Protected `/dashboard` route that only signed-in users can open.
@@ -100,7 +104,7 @@ The workflow in `.github/workflows/deploy.yml` runs the tests, builds the app an
 | `src/context` | Authentication context |
 | `src/lib` | Budget calculations, Firebase setup, shared-trip database access and exchange-rate requests |
 | `tests` | Unit tests |
-| `docs` | Screenshots and testing guide |
+| `docs` | Project report, proposal, screenshots and testing guide |
 
 ## API
 `GET https://open.er-api.com/v6/latest/{base}` returns daily rates for the base currency. Successful results are cached until the next update. Rates are indicative, not bank quotes. Attribution: [Rates By Exchange Rate API](https://www.exchangerate-api.com/).
