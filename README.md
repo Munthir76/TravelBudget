@@ -4,6 +4,16 @@ TravelBudget is a React web application for students, independent travelers and 
 
 **Live demo:** https://munthir76.github.io/TravelBudget/
 
+## Demo account
+New users can try the app without registering by signing in at https://munthir76.github.io/TravelBudget/#/login with this test account:
+
+| Field | Value |
+|---|---|
+| Email | `demo@travelbudget.app` |
+| Password | `Demo@2026` |
+
+This account is for testing only. Do not enter personal or sensitive data in it.
+
 ## Documents
 - [Project Report (PDF)](docs/TravelBudget-Report.pdf)
 - [Project Proposal (PDF)](docs/TravelBudget-Proposal.pdf)
